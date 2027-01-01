@@ -12,22 +12,23 @@ export default function HomePage() {
   return (
     <>
       <div id="hero" data-webild-section="HeroArchPosterMedia" data-webild-section-id="HeroArchPosterMedia-1" data-section="hero" className="contents" data-scene>
-        <HeroArchPosterMedia videoSrc="https://storage.googleapis.com/webild/users/user_3LtnXgsuc4LuvPqp5KSeg3o15vP/generated/videos/first-build-5ecf4e35-baf8-40e1-a845-a7d3e574f0e5-1798817059226.mp4"
-          title="Sterling Custom"
-          script="Homes"
-          labelLeft="Timeless spaces"
-          labelRight="built to endure"
-          marquee={[
-            "Natural light",
-            "Enduring stone",
-            "Quiet craft"
-          ]}
-          imageSrc="https://img.b2bpic.net/free-photo/minimalist-spacious-interior-design_23-2150378907.jpg?_wi=1"
-          imageAlt="minimalist and spacious interior design"
-          cta={{
-            text: "View portfolio",
+        <HeroArchPosterMedia
+          eyebrow="Bespoke residential architecture"
+          title={"Architecture\nBeyond Ordinary."}
+          italicWord="Beyond"
+          supportingText="Exceptional custom residences, thoughtfully designed around the way you live."
+          imageSrc="https://img.b2bpic.net/free-photo/living-room-without-electric-light-inside-modern-house-blackout_123827-35881.jpg"
+          imageAlt="contemporary limestone glass house warm lighting"
+          primaryCta={{
+            text: "DISCOVER OUR APPROACH",
+            href: "#about"
+          }}
+          secondaryCta={{
+            text: "EXPLORE OUR WORK",
             href: "#gallery"
           }}
+          scrollLabel="Scroll"
+          scrollHref="#about"
         />
       </div>
 
