@@ -42,8 +42,8 @@ export default function HomePage() {
           note="Bespoke residential architecture"
           items={[
             {
-              imageSrc: "photo://contemporary luxury residence natural stone wall warm sunlight architecture",
-              imageAlt: "Contemporary custom residence featuring natural stone architecture bathed in warm sunlight"
+              imageSrc: "https://img.b2bpic.net/free-photo/ai-generated-modern-styled-entryway_23-2150692333.jpg",
+              imageAlt: "contemporary luxury home natural stone wall"
             }
           ]}
         />
