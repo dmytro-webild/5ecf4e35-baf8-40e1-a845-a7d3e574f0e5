@@ -37,16 +37,13 @@ export default function HomePage() {
           title="Crafted to endure"
           label="Our architectural philosophy"
           placeTitle="Stone and light"
+          philosophy="We believe exceptional architecture is more than a structure. It is the thoughtful balance of material, light and space, creating homes that remain meaningful for generations."
           description="True luxury is built from natural materials, quiet precision, and daylight shaped for daily life."
           note="Bespoke residential architecture"
           items={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/sunlit-minimalist-room-meditation-space_23-2151935115.jpg",
-              imageAlt: "Sunlit minimalist room meditation space"
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/textured-stone-wall-background_58702-24444.jpg",
-              imageAlt: "Textured Stone Wall Background"
+              imageSrc: "photo://contemporary luxury residence natural stone wall warm sunlight architecture",
+              imageAlt: "Contemporary custom residence featuring natural stone architecture bathed in warm sunlight"
             }
           ]}
         />
