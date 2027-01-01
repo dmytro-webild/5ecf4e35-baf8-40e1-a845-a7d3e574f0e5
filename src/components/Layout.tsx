@@ -12,6 +12,7 @@ export default function Layout() {
             text: "Schedule a consultation",
             href: "#contact-visit-arch"
           }}
+          delay={0.25}
           logoSrc="https://storage.googleapis.com/webild/generated/logos/5ecf4e35-baf8-40e1-a845-a7d3e574f0e5-1798817051447.svg"
         />
       </header>
