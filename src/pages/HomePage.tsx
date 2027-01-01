@@ -52,8 +52,7 @@ export default function HomePage() {
       <div id="gallery" data-webild-section="GalleryWindowMerge" data-webild-section-id="GalleryWindowMerge-1" data-section="gallery" data-scene data-gallery>
         <GalleryWindowMerge
           word="Residences"
-          quote="Every site dictates the frame, drawing natural light deep into rooms built to endure."
-          credit="Natalie Kelly, Principal Architect"
+          quote="Every residence begins with a vision. We transform that vision into thoughtfully designed spaces that celebrate architecture, craftsmanship and the art of living."
           imageSrc="https://img.b2bpic.net/free-photo/photorealistic-wooden-house-with-timber-structure_23-2151302616.jpg"
           imageAlt="Photorealistic wooden house with timber structure"
           items={[
