@@ -17,8 +17,8 @@ export default function HomePage() {
           title={"Architecture\nBeyond Ordinary."}
           italicWord="Beyond"
           supportingText="Exceptional custom residences, thoughtfully designed around the way you live."
-          imageSrc="photo://extraordinary contemporary luxury custom home architecture limestone glass twilight pool warm lighting"
-          imageAlt="Extraordinary contemporary custom residence with limestone walls, expansive floor-to-ceiling glass, and warm interior architectural lighting at dusk"
+          imageSrc="https://img.b2bpic.net/free-photo/living-room-without-electric-light-inside-modern-house-blackout_123827-35881.jpg"
+          imageAlt="contemporary limestone glass house warm lighting"
           primaryCta={{
             text: "DISCOVER OUR APPROACH",
             href: "#about"
